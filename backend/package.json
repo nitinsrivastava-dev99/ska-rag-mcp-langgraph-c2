@@ -1,0 +1,20 @@
+{
+  "name": "secure-knowledge-assistant",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-sqlite --watch server.js",
+    "ingest": "node --experimental-sqlite ingest.js",
+    "search": "node --experimental-sqlite search.js",
+    "agent": "node --experimental-sqlite agent.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@langchain/langgraph": "^1.7.7",
+    "@langchain/openai": "^1.8.7",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}
