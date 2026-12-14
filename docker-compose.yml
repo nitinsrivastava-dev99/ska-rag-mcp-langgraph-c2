@@ -4,7 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "8080:8080"
+      - "8081:8081"
     env_file:
       - .env
     volumes:
@@ -16,9 +16,9 @@ services:
       context: .
       dockerfile: Dockerfile.web
     ports:
-      - "5173:5173"
+      - "5174:5174"
     environment:
-      API_PROXY: http://api:8080
+      API_PROXY: http://api:8081
     depends_on:
       - api
     restart: unless-stopped
